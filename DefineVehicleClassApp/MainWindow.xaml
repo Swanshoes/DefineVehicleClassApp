@@ -1,0 +1,19 @@
+﻿<Window x:Class="DefineVehicleClassApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DefineVehicleClassApp"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="0*"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <ListBox d:ItemsSource="{d:SampleData ItemCount=5}" Margin="541,34,37,51" Grid.ColumnSpan="2" Background="#FFC7CAC6"/>
+        <Button x:Name="AddVehicle" Content="Add Vehicle" Grid.ColumnSpan="2" HorizontalAlignment="Left" Margin="400,98,0,0" VerticalAlignment="Top" Height="40" Width="84" Click="Button_Click" Background="#FF61C746"/>
+        <Button x:Name="Delete" Content="Delete Vehicle" Grid.ColumnSpan="2" HorizontalAlignment="Left" Margin="400,230,0,0" VerticalAlignment="Top" Height="40" Width="84" Click="Button_Click" Background="#FFEF1010"/>
+
+    </Grid>
+</Window>
