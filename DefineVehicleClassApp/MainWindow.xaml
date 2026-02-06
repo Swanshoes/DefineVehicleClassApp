@@ -11,9 +11,15 @@
             <ColumnDefinition Width="0*"/>
             <ColumnDefinition/>
         </Grid.ColumnDefinitions>
-        <ListBox d:ItemsSource="{d:SampleData ItemCount=5}" Margin="541,34,37,51" Grid.ColumnSpan="2" Background="#FFC7CAC6"/>
+        <ListBox x:Name="VehiclesListBox" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="541,34,37,51" Grid.ColumnSpan="2" Background="#FFC7CAC6"/>
         <Button x:Name="AddVehicle" Content="Add Vehicle" Grid.ColumnSpan="2" HorizontalAlignment="Left" Margin="400,98,0,0" VerticalAlignment="Top" Height="40" Width="84" Click="Button_Click" Background="#FF61C746"/>
         <Button x:Name="Delete" Content="Delete Vehicle" Grid.ColumnSpan="2" HorizontalAlignment="Left" Margin="400,230,0,0" VerticalAlignment="Top" Height="40" Width="84" Click="Button_Click" Background="#FFEF1010"/>
+        <TextBox x:Name="VehicleNameTB" Grid.ColumnSpan="2" HorizontalAlignment="Left" Margin="224,118,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120" Height="24"/>
+        <TextBox x:Name="VehicleYearTB" Grid.ColumnSpan="2" HorizontalAlignment="Left" Margin="224,241,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="VehicleModelTB" Grid.ColumnSpan="2" HorizontalAlignment="Left" Margin="224,178,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <Label x:Name="MakeLabel" Content="Enter vehicle make:" Grid.ColumnSpan="2" HorizontalAlignment="Left" Margin="101,114,0,0" VerticalAlignment="Top" Width="135"/>
+        <Label x:Name="ModelTB" Content="Enter vehicle model:" Grid.ColumnSpan="2" HorizontalAlignment="Left" Margin="101,174,0,0" VerticalAlignment="Top" Width="135"/>
+        <Label x:Name="ModelTB_Copy" Content="Enter vehicle year:" Grid.ColumnSpan="2" HorizontalAlignment="Left" Margin="101,237,0,0" VerticalAlignment="Top" Width="135"/>
 
     </Grid>
 </Window>

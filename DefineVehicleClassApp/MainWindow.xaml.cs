@@ -1,13 +1,4 @@
-﻿using System.Text;
-using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Navigation;
-using System.Windows.Shapes;
+﻿using System.Windows;
 
 namespace DefineVehicleClassApp
 {
@@ -25,7 +16,15 @@ namespace DefineVehicleClassApp
 
         private void Button_Click(object sender, RoutedEventArgs e)
         {
-
+            Vehicle vehicle = new Vehicle(                
+                VehicleNameTB.Text,
+                 VehicleModelTB.Text,
+                 int.TryParse(VehicleYearTB.Text, out int year) ? year : 0
+             );            
+            VehiclesListBox.Items.Add(vehicle);
+            VehicleNameTB.Clear();
+            VehicleModelTB.Clear();
+            VehicleYearTB.Clear();
         }
     }
 
